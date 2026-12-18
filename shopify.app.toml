@@ -53,3 +53,7 @@ redirect_urls = [ "https://cart-elevate.vercel.app/api/auth" ]
 
 [build]
 automatically_update_urls_on_dev = true
+
+
+[network_access]
+allowed_sources=["https://cart-elevate.vercel.app"]
